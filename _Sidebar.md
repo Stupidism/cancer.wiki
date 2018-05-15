@@ -2,6 +2,7 @@
 - [人力](https://github.com/Stupidism/cancer/wiki/%E4%BA%BA%E5%8A%9B)
 - [预算](https://github.com/Stupidism/cancer/wiki/%E9%A2%84%E7%AE%97)
 - [选择医院](https://github.com/Stupidism/cancer/wiki/%E9%80%89%E6%8B%A9%E5%8C%BB%E9%99%A2)
+- [选择医生](https://github.com/Stupidism/cancer/wiki/%E9%80%89%E6%8B%A9%E5%8C%BB%E7%94%9F)
 
 **治疗过程**
 
